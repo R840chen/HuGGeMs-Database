@@ -55,6 +55,7 @@
   .stat-card { background: #fff; border-radius: var(--radius); padding: 24px 20px; text-align: center; box-shadow: var(--shadow); }
   .stat-card .num { font-size: 32px; font-weight: 700; color: var(--primary); }
   .stat-card .label { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+  .stat-card .sub { font-size: 11px; color: #9aa7b0; margin-top: 6px; line-height: 1.45; }
   
   /* Sections */
   .section { margin: 48px auto; }
@@ -119,7 +120,7 @@
 <!-- Hero -->
 <section class="hero">
   <h2>HuGGeMs Database</h2>
-  <p>A comprehensively curated resource designed for taxonomic profiling of human gut metagenomes. Integrating 228,837 high-quality genomes, 11,376 species-level genome bins (SGBs), and 1.86 million unique marker genes, compatible with the MetaPhlAn4 framework.</p>
+  <p>A comprehensively curated resource designed for taxonomic profiling of human gut metagenomes. Integrating 228,837 high-quality genomes, which were clustered into 11,376 species-level genome bins (SGBs); 10,895 SGBs passed marker-gene filtering and constitute the final database, yielding 1.86 million unique marker genes. Fully compatible with the MetaPhlAn4 framework.</p>
   <div class="search-box">
     <input type="text" id="quickSearch" placeholder="Search by species name, gene name, or NCBI accession..." onkeydown="if(event.key==='Enter')doSearch()">
     <button onclick="doSearch()">🔍 Search</button>
@@ -138,8 +139,9 @@
     <div class="label">High-Quality Genomes</div>
   </div>
   <div class="stat-card">
-    <div class="num">11,376</div>
+    <div class="num">10,895</div>
     <div class="label">Species-Level Genome Bins (SGBs)</div>
+    <div class="sub">11,376 SGBs from clustering,<br>10,895 retained in the final database</div>
   </div>
   <div class="stat-card">
     <div class="num">1.86M</div>
